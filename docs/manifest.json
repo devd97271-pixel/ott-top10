@@ -1,6 +1,6 @@
 {
  "id": "community.ott.top10",
- "version": "1.0.498856",
+ "version": "1.0.498862",
  "name": "OTT Top 10",
  "description": "Cinema, new releases and Top 10 per OTT platform.",
  "resources": [
@@ -191,6 +191,11 @@
    "type": "series",
    "id": "in2-apple-tv-top-series",
    "name": "Apple TV+ Top 10"
+  },
+  {
+   "type": "movie",
+   "id": "in2-hoichoi-new-movie",
+   "name": "Hoichoi New Release"
   },
   {
    "type": "series",
