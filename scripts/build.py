@@ -88,6 +88,7 @@ def log(*a):
 
 def note(*a):
     msg = " ".join(str(x) for x in a)
+    msg = re.sub(r"api_key=[^&\s\"']+", "api_key=HIDDEN", msg)      # never publish the TMDB key in status.json
     print(msg, flush=True)
     NOTES.append(msg[:400])
 
@@ -574,7 +575,15 @@ _NEW_FIELDS_IMG = """objectType
       content(country: $country, language: $language) {
         title originalReleaseYear originalReleaseDate externalIds { imdbId tmdbId }
         posterUrl(profile: S718, format: JPG) backdrops(profile: S1920, format: JPG) { backdropUrl } }"""
+_SHOW_FRAG = """... on Season { show { content(country: $country, language: $language) {
+          title originalReleaseYear externalIds { imdbId tmdbId }
+          posterUrl(profile: S718, format: JPG) backdrops(profile: S1920, format: JPG) { backdropUrl } } } }"""
 JW_NEW_VARIANTS = [
+    {"paged": True, "q": """query New($country: Country!, $language: Language!, $date: Date!, $first: Int!,
+  $after: String, $filter: TitleFilter) {
+  newTitles(country: $country, date: $date, first: $first, after: $after, filter: $filter) {
+    pageInfo { endCursor hasNextPage }
+    edges { node { """ + _NEW_FIELDS_IMG + " " + _SHOW_FRAG + """ } } } }"""},
     {"paged": True, "q": """query New($country: Country!, $language: Language!, $date: Date!, $first: Int!,
   $after: String, $filter: TitleFilter) {
   newTitles(country: $country, date: $date, first: $first, after: $after, filter: $filter) {
@@ -603,6 +612,15 @@ def jw_diag():
                 note("JW query:", f["name"], "(", args, ")")
     except Exception as e:
         note("JW introspection failed:", e)
+
+
+def clean_show_title(t):
+    """JustWatch season nodes are often titled just 'Season 1' / 'S52'. Strip season labels; '' if nothing is left."""
+    t = (t or "").strip()
+    t = re.sub(r"\s*[-\u2013:]*\s*(\[?OV\]?\s*)?\b(season|series|s)[\s-]*\d+\b.*$", "", t, flags=re.I).strip(" -:\u2013")
+    if re.fullmatch(r"(mini\s*series|season|series|s\d*)?", t, flags=re.I):
+        return ""
+    return t
 
 
 def jw_enum_diag():
@@ -637,6 +655,9 @@ def _jw_day(pkgs, day, variant, types=("MOVIE", "SHOW")):
         for e in edges or []:
             n = (e or {}).get("node") or e or {}
             c = n.get("content") or {}
+            sc = ((n.get("show") or {}).get("content")) or None     # season node -> use the parent show
+            if sc:
+                c = sc
             ext = c.get("externalIds") or {}
             if not c.get("title"):
                 continue
@@ -652,8 +673,13 @@ def _jw_day(pkgs, day, variant, types=("MOVIE", "SHOW")):
                 img = "https://images.justwatch.com" + img
             if img and not img.startswith("http"):
                 img = None
+            ttl = c.get("title")
+            if n.get("objectType") != "MOVIE":
+                ttl = clean_show_title(ttl)            # "Castle In The Time - Season 1" -> "Castle In The Time"
+                if not ttl and not (ext.get("tmdbId") or ext.get("imdbId")):
+                    continue                           # just "Season 1" and no ids: cannot tell which show it is
             out.append({"kind": "movie" if n.get("objectType") == "MOVIE" else "series", "img": img,
-                        "otype": n.get("objectType"), "title": c.get("title"), "year": c.get("originalReleaseYear"),
+                        "otype": n.get("objectType"), "title": ttl, "year": c.get("originalReleaseYear"),
                         "tmdb": ext.get("tmdbId"), "imdb": ext.get("imdbId"), "date": str(day)})
         pi = d.get("pageInfo") if isinstance(d, dict) else None
         if not (variant["paged"] and pi and pi.get("hasNextPage") and pi.get("endCursor")):
@@ -690,7 +716,7 @@ def jw_arrivals(pkgs):
     days = [TODAY - dt.timedelta(days=i) for i in range((TODAY - start).days + 1)]
     res, todo = [], []
     for day in days:
-        hit = CACHE.get(f"jwn1:{key}:{day}")
+        hit = CACHE.get(f"jwn2:{key}:{day}")
         if hit and (day < TODAY - dt.timedelta(days=3)) and time.time() - hit["t"] < 40 * 86400:
             res += hit["items"]
         else:
@@ -699,7 +725,7 @@ def jw_arrivals(pkgs):
     def one(day):
         try:
             items = _jw_day(pkgs, day, var)
-            CACHE[f"jwn1:{key}:{day}"] = {"t": time.time(), "items": items}
+            CACHE[f"jwn2:{key}:{day}"] = {"t": time.time(), "items": items}
             return items
         except Exception as e:
             note("JW arrivals day failed", str(day), str(e)[:120])
@@ -713,7 +739,7 @@ def jw_arrivals(pkgs):
         note("JW arrivals: no series in combined feed, retrying with SHOW only. types:", ARR_TYPES)
 
         def one_s(day):
-            ck = f"jwn1s:{key}:{day}"
+            ck = f"jwn2s:{key}:{day}"
             hit = CACHE.get(ck)
             if hit and day < TODAY - dt.timedelta(days=3) and time.time() - hit["t"] < 40 * 86400:
                 return hit["items"]
@@ -1838,11 +1864,10 @@ def main():
         jw_names = match_names(jw_packages.keys(), plat["match"])
         jw_short = [jw_packages[n] for n in jw_names]
         if plat.get("jw_packages"):
-            ov = [x for x in plat["jw_packages"] if x in jw_packages.values()]
-            if ov:
-                jw_short = ov
-            else:
-                note(name, ": jw_packages override not found:", plat["jw_packages"])
+            jw_short = list(plat["jw_packages"])
+            lost = [x for x in jw_short if x not in jw_packages.values()]
+            if lost:
+                note(name, ": jw_packages not in JW's package list (used anyway):", lost)
         if plat.get("tmdb_providers"):
             tm_ids = [str(x) for x in plat["tmdb_providers"]]
             for pr in tm_providers.values():
