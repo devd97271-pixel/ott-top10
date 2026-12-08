@@ -570,7 +570,16 @@ ARR_STATE = {"broken": False, "variant": None}
 _NEW_FIELDS = """objectType
       content(country: $country, language: $language) {
         title originalReleaseYear originalReleaseDate externalIds { imdbId tmdbId } }"""
+_NEW_FIELDS_IMG = """objectType
+      content(country: $country, language: $language) {
+        title originalReleaseYear originalReleaseDate externalIds { imdbId tmdbId }
+        posterUrl(profile: S718, format: JPG) backdrops(profile: S1920, format: JPG) { backdropUrl } }"""
 JW_NEW_VARIANTS = [
+    {"paged": True, "q": """query New($country: Country!, $language: Language!, $date: Date!, $first: Int!,
+  $after: String, $filter: TitleFilter) {
+  newTitles(country: $country, date: $date, first: $first, after: $after, filter: $filter) {
+    pageInfo { endCursor hasNextPage }
+    edges { node { """ + _NEW_FIELDS_IMG + """ } } } }"""},
     {"paged": True, "q": """query New($country: Country!, $language: Language!, $date: Date!, $first: Int!,
   $after: String, $filter: TitleFilter) {
   newTitles(country: $country, date: $date, first: $first, after: $after, filter: $filter) {
@@ -632,7 +641,18 @@ def _jw_day(pkgs, day, variant, types=("MOVIE", "SHOW")):
             if not c.get("title"):
                 continue
             ARR_TYPES[n.get("objectType")] = ARR_TYPES.get(n.get("objectType"), 0) + 1
-            out.append({"kind": "movie" if n.get("objectType") == "MOVIE" else "series",
+            img = None
+            try:
+                bds = c.get("backdrops") or []
+                img = (bds[0] or {}).get("backdropUrl") if bds else None
+            except Exception:
+                img = None
+            img = img or c.get("posterUrl")
+            if img and img.startswith("/"):
+                img = "https://images.justwatch.com" + img
+            if img and not img.startswith("http"):
+                img = None
+            out.append({"kind": "movie" if n.get("objectType") == "MOVIE" else "series", "img": img,
                         "otype": n.get("objectType"), "title": c.get("title"), "year": c.get("originalReleaseYear"),
                         "tmdb": ext.get("tmdbId"), "imdb": ext.get("imdbId"), "date": str(day)})
         pi = d.get("pageInfo") if isinstance(d, dict) else None
@@ -1290,7 +1310,8 @@ def build_catalog(catid, name, kind, ids, mode, prov, src, tag=None):
             if spec:                      # JustWatch title with no TMDB match: card with title text only
                 yr = str(spec.get("year") or "")
                 rec = {"title": spec["title"], "title_text": spec["title"], "logo": None, "year": yr, "yrange": yr,
-                       "genre": "", "imdb": spec.get("imdb"), "rating": 0, "date": "", "cert": "", "img": None}
+                       "genre": "", "imdb": spec.get("imdb"), "rating": 0, "date": spec.get("date") or "", "cert": "",
+                       "img": spec.get("img")}
                 key = slugify(spec["title"])[:40] or "x"
             else:
                 rec = details(tkind, tid)
@@ -1298,7 +1319,11 @@ def build_catalog(catid, name, kind, ids, mode, prov, src, tag=None):
             n = rank + 1
             rv, tag_i = dict(rec), tag
             if mode == "new":
-                d = arrival_date(tkind, tid) or eff_date(tkind, rec)   # date it came to this OTT
+                if spec:
+                    d = None
+                    rv["date"] = spec.get("date") or ""
+                else:
+                    d = arrival_date(tkind, tid) or eff_date(tkind, rec)   # date it came to this OTT
                 if d:
                     rv["date"] = str(d)
                 if tkind == "tv":
@@ -1308,7 +1333,13 @@ def build_catalog(catid, name, kind, ids, mode, prov, src, tag=None):
             sig = hashlib.md5(json.dumps([POSTER_VER, show, n, mode, tag_i, (prov or {}).get("name")],
                                          sort_keys=True, default=str).encode()).hexdigest()[:12]
             if not ((POSTERS / fname).exists() and CACHE.get(f"ps:{fname}") == sig):
-                make_poster(rv, n, POSTERS / fname, prov, mode, tag_i)
+                try:
+                    make_poster(rv, n, POSTERS / fname, prov, mode, tag_i)
+                except Exception:
+                    if spec is None or not rv.get("img"):
+                        raise
+                    rv["img"] = None             # JustWatch image failed -> plain dark card
+                    make_poster(rv, n, POSTERS / fname, prov, mode, tag_i)
                 CACHE[f"ps:{fname}"] = sig
             rank = n
             WRITTEN.add(("posters", fname))
@@ -1671,10 +1702,20 @@ def new_ids(kind, tk, jw_short, tm_ids):
                                 ids.append(got[0])
                         else:
                             miss.append(it.get("title"))
+                            yr = it.get("year")
+                            # new TV shows only: an unmatched show must have premiered recently
+                            if kind == "series" and not (yr and int(yr) >= (TODAY - dt.timedelta(
+                                    days=max(int(WIN["days"]), 90))).year):
+                                continue
+                            sp = {"title": it.get("title"), "year": yr, "imdb": it.get("imdb"),
+                                  "date": it["date"], "img": it.get("img")}
+                            if it.get("title") and not any(isinstance(x, dict) and x["title"] == sp["title"]
+                                                           and x["year"] == sp["year"] for x in ids):
+                                ids.append(sp)
                     if len(ids) >= NEW_LIMIT + 8:
                         break
                 if miss:
-                    note(f"JW arrivals {jw_short} {kind}: not found on TMDB ({len(miss)}):", miss[:8])
+                    note(f"JW arrivals {jw_short} {kind}: not on TMDB ({len(miss)}, shown as title-only cards):", miss[:8])
                 src.append("justwatch-new")
         except Exception as e:
             note("JustWatch arrivals failed", e)
@@ -1718,9 +1759,15 @@ def new_ids(kind, tk, jw_short, tm_ids):
             src.append("tmdb")
         except Exception as e:
             note("TMDB new failed", e)
-    prefetch(tk, ids)
+    prefetch(tk, [t for t in ids if not isinstance(t, dict)])
     keep = []
     for tid in ids:
+        if isinstance(tid, dict):
+            try:
+                keep.append((dt.date.fromisoformat(tid["date"]), tid))
+            except (ValueError, KeyError):
+                pass
+            continue
         try:
             rec = details(tk, tid)
             if tk == "tv" and (tk, tid) not in EP_LABEL:
