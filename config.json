@@ -63,7 +63,10 @@
    "flixpatrol": [
     "mx-player"
    ],
-   "new_days": 90
+   "new_days": 90,
+   "jw_packages": [
+    "mni"
+   ]
   },
   {
    "name": "SonyLIV",
