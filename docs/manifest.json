@@ -1,6 +1,6 @@
 {
  "id": "community.ott.top10",
- "version": "1.0.499102",
+ "version": "1.0.499111",
  "name": "OTT Top 10",
  "description": "Cinema, new releases and Top 10 per OTT platform.",
  "resources": [
@@ -91,6 +91,11 @@
    "type": "series",
    "id": "in2-jiohotstar-top-series",
    "name": "JioHotstar Top 10"
+  },
+  {
+   "type": "movie",
+   "id": "in2-crunchyroll-new-movie",
+   "name": "Crunchyroll New Release"
   },
   {
    "type": "series",
