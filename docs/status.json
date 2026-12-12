@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 03:16 IST",
+ "updated": "2026-12-12 17:14 IST",
  "catalogs": {
   "in2-cinema-now": {
    "name": "Now Showing in Cinema",
@@ -9,7 +9,7 @@
   "in2-cinema-upcoming": {
    "name": "Upcoming in Cinema",
    "source": "tmdb",
-   "items": 60
+   "items": 59
   },
   "in2-netflix-new-movie": {
    "name": "Netflix New Release",
@@ -34,7 +34,7 @@
   "in2-prime-video-new-movie": {
    "name": "Prime Video New Release",
    "source": "justwatch-new",
-   "items": 27
+   "items": 34
   },
   "in2-prime-video-new-series": {
    "name": "Prime Video New Release",
@@ -79,7 +79,7 @@
   "in2-crunchyroll-new-series": {
    "name": "Crunchyroll New Release",
    "source": "justwatch-new+new-series",
-   "items": 11
+   "items": 7
   },
   "in2-crunchyroll-top-movie": {
    "name": "Crunchyroll Top 10",
@@ -118,8 +118,8 @@
   },
   "in2-sonyliv-new-series": {
    "name": "SonyLIV New Release",
-   "source": "new-series",
-   "items": 6
+   "source": "justwatch-new+new-series",
+   "items": 7
   },
   "in2-sonyliv-top-movie": {
    "name": "SonyLIV Top 10",
@@ -215,24 +215,24 @@
   "Hoichoi | JW used: ['hoc'] | TMDB ids: ['315'] | JW names like it: ['Hoichoi=hoc']",
   "JW arrivals day failed 2026-12-11 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-09 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-12-10 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-12 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-12-08 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-12-10 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-07 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-12-05 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-12-08 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-06 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-12-04 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-12-05 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-03 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-02 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-12-04 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-12-01 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-30 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-29 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-28 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-27 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-26 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-11-24 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-25 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-23 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-11-24 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-22 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-21 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-20 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
@@ -242,32 +242,32 @@
   "JW arrivals day failed 2026-11-16 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-15 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-14 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-11-12 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-13 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-11 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-11-12 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-10 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-11-08 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-09 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-07 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-11-08 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-06 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-05 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-11-03 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-04 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-11-03 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-02 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-10-31 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-11-01 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-30 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-10-31 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-29 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-28 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-10-26 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-27 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-10-26 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-25 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-24 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-23 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-22 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-21 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-10-20 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-19 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-10-20 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-18 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-17 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-10-16 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
@@ -310,12 +310,12 @@
   "JW arrivals day failed 2026-09-09 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-08 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-07 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-09-06 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-05 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-09-06 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-04 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-03 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
-  "JW arrivals day failed 2026-09-02 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-09-01 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals day failed 2026-09-02 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-08-31 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-08-30 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals day failed 2026-08-29 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
