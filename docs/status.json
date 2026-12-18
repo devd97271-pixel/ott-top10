@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:29 IST",
+ "updated": "2026-12-18 22:13 IST",
  "catalogs": {
   "in2-cinema-now": {
    "name": "Now Showing in Cinema",
@@ -13,162 +13,157 @@
   },
   "in2-netflix-new-movie": {
    "name": "Netflix New Release",
-   "source": "justwatch-new",
+   "source": "tmdb",
    "items": 20
   },
   "in2-netflix-new-series": {
    "name": "Netflix New Release",
-   "source": "justwatch-new+new-series",
+   "source": "tmdb",
    "items": 20
   },
   "in2-netflix-top-movie": {
    "name": "Netflix Top 10",
-   "source": "tudum+justwatch-top",
+   "source": "tudum+tmdb-popular",
    "items": 10
   },
   "in2-netflix-top-series": {
    "name": "Netflix Top 10",
-   "source": "tudum+justwatch-top",
+   "source": "tudum+tmdb-popular",
    "items": 10
   },
   "in2-prime-video-new-movie": {
    "name": "Prime Video New Release",
-   "source": "justwatch-new",
+   "source": "tmdb",
    "items": 20
   },
   "in2-prime-video-new-series": {
    "name": "Prime Video New Release",
-   "source": "justwatch-new+new-series",
+   "source": "tmdb",
    "items": 20
   },
   "in2-prime-video-top-movie": {
    "name": "Prime Video Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-prime-video-top-series": {
    "name": "Prime Video Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-jiohotstar-new-movie": {
    "name": "JioHotstar New Release",
-   "source": "justwatch-new",
+   "source": "tmdb",
    "items": 20
   },
   "in2-jiohotstar-new-series": {
    "name": "JioHotstar New Release",
-   "source": "justwatch-new+new-series",
+   "source": "tmdb",
    "items": 20
   },
   "in2-jiohotstar-top-movie": {
    "name": "JioHotstar Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-jiohotstar-top-series": {
    "name": "JioHotstar Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
-  },
-  "in2-crunchyroll-new-movie": {
-   "name": "Crunchyroll New Release",
-   "source": "justwatch-new",
-   "items": 9
   },
   "in2-crunchyroll-new-series": {
    "name": "Crunchyroll New Release",
-   "source": "justwatch-new",
-   "items": 12
+   "source": "tmdb",
+   "items": 20
   },
   "in2-crunchyroll-top-movie": {
    "name": "Crunchyroll Top 10",
-   "source": "justwatch-top+tmdb-popular",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-crunchyroll-top-series": {
    "name": "Crunchyroll Top 10",
-   "source": "justwatch-top+tmdb-popular",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-mx-player-new-movie": {
    "name": "MX Player New Release",
-   "source": "justwatch-new",
-   "items": 20
+   "source": "tmdb",
+   "items": 1
   },
   "in2-mx-player-new-series": {
    "name": "MX Player New Release",
-   "source": "justwatch-new+new-series",
-   "items": 4
+   "source": "new-series",
+   "items": 2
   },
   "in2-mx-player-top-movie": {
    "name": "MX Player Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-mx-player-top-series": {
    "name": "MX Player Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-sonyliv-new-movie": {
    "name": "SonyLIV New Release",
-   "source": "justwatch-new",
-   "items": 20
+   "source": "tmdb",
+   "items": 12
   },
   "in2-sonyliv-new-series": {
    "name": "SonyLIV New Release",
-   "source": "justwatch-new+new-series",
-   "items": 8
+   "source": "tmdb",
+   "items": 7
   },
   "in2-sonyliv-top-movie": {
    "name": "SonyLIV Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-sonyliv-top-series": {
    "name": "SonyLIV Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-zee5-new-movie": {
    "name": "Zee5 New Release",
-   "source": "justwatch-new",
-   "items": 20
+   "source": "tmdb",
+   "items": 17
   },
   "in2-zee5-new-series": {
    "name": "Zee5 New Release",
-   "source": "justwatch-new+new-series",
-   "items": 8
+   "source": "tmdb",
+   "items": 5
   },
   "in2-zee5-top-movie": {
    "name": "Zee5 Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-zee5-top-series": {
    "name": "Zee5 Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-apple-tv-new-movie": {
    "name": "Apple TV+ New Release",
-   "source": "justwatch-new",
-   "items": 10
+   "source": "justwatch+tmdb",
+   "items": 8
   },
   "in2-apple-tv-new-series": {
    "name": "Apple TV+ New Release",
-   "source": "justwatch-new+new-series",
+   "source": "new-series",
    "items": 7
   },
   "in2-apple-tv-top-movie": {
    "name": "Apple TV+ Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-apple-tv-top-series": {
    "name": "Apple TV+ Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-hoichoi-new-movie": {
@@ -178,136 +173,107 @@
   },
   "in2-hoichoi-new-series": {
    "name": "Hoichoi New Release",
-   "source": "new-series",
+   "source": "tmdb",
    "items": 1
   },
   "in2-hoichoi-top-movie": {
    "name": "Hoichoi Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-hoichoi-top-series": {
    "name": "Hoichoi Top 10",
-   "source": "justwatch-top",
-   "items": 9
+   "source": "tmdb-popular",
+   "items": 10
   }
  },
  "notes": [
+  "JustWatch packages failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "Netflix Tudum latest week for IN : 2026-12-13",
   "BookMyShow failed: BookMyShow HTTP 403",
   "BookMyShow failed: BookMyShow HTTP 403",
-  "Netflix | JW used: ['nfx'] | TMDB ids: ['8'] | JW names like it: ['Netflix=nfx', 'Netflix Kids=nfk']",
+  "Netflix | JW used: [] | TMDB ids: ['8'] | JW names like it: []",
+  "JustWatch package not found for Netflix",
   "FlixPatrol netflix HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 58}",
-  "JW arrivals types after retry: {'MOVIE': 105, 'SHOW_SEASON': 24}",
-  "JW arrivals ['nfx'] movie: 808 titles in 60 days",
-  "JW arrivals ['nfx'] series: 244 titles in 60 days",
-  "JW arrivals ['nfx'] series raw: [('Tantara', '12-18', 'SHOW_SEASON'), ('The Melody of Love', '12-18', 'SHOW_SEASON'), ('Good Morning STARTO', '12-18', 'SHOW_SEASON'), ('Last Meals', '12-18', 'SHOW_SEASON'), ('Quiztopia', '12-18', 'SHOW_SEASON'), ('Love Is Blind: South Africa', '12-18', 'SHOW_SEASON'), ('Sword Art Online', '12-18', 'SHOW_SEASON'), ('Sword Art Online', '12-18', 'SHOW_SEASON')]",
-  "JW arrivals ['nfx'] series: not on TMDB (1, shown as title-only cards): ['John Cena Classic']",
-  "TV new series ['nfx']: 65 shows; [('12-18', 342511, 'NEW SHOW'), ('12-17', 320759, 'NEW SHOW'), ('12-17', 283220, 'NEW SHOW'), ('12-15', 331822, 'NEW SHOW'), ('12-11', 256726, 'NEW SHOW'), ('12-10', 270596, 'NEW SHOW')]",
   "Tudum movie: approx match for Ādarsha Kutumbam House No: 47-AK47",
   "Netflix : FlixPatrol data not available",
-  "JW top Netflix movie: ['365 dni', 'Scene', 'Drishyam: The Conclusion', 'Hanuman Ansh', 'Spider-Man: Brand New Day', 'O.M: Operation Mole', 'Pradhama Drishtiya Kuttakkar', 'Prahaar: The Untold Story of Ujjwal Nikam', 'Aadarsha Kutumbam House No 47', 'Ranabaali']",
+  "Netflix : JustWatch package not found",
   "Tudum series: approx match for O Saathi Re: The Shape of Desire",
   "Tudum series: approx match for Chaalchitra: The Sacred Frame",
   "Tudum series: approx match for Akka: The Protectors",
   "Tudum series: not found on TMDB: ['Roadies Rebirth']",
   "Netflix : FlixPatrol data not available",
-  "JW top Netflix series: ['Dhindora', 'FROM', 'The Mentalist', 'The Body', 'Dark', 'Akka', 'Black Clover', 'Money Heist', 'The Hunting Wives', 'The Great Indian Kapil Show']",
-  "Prime Video | JW used: ['prv'] | TMDB ids: ['119'] | JW names like it: ['Amazon Prime Video=prv']",
+  "Netflix : JustWatch package not found",
+  "Prime Video | JW used: [] | TMDB ids: ['119'] | JW names like it: []",
+  "JustWatch package not found for Prime Video",
   "FlixPatrol amazon-prime HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 174, 'SHOW_SEASON': 24}",
-  "JW arrivals ['prv'] movie: 1150 titles in 60 days",
-  "JW arrivals ['prv'] series: 349 titles in 60 days",
-  "JW arrivals ['prv'] series raw: [('Nine to Six', '12-17', 'SHOW_SEASON'), ('LOL: Last One Laughing Spain', '12-17', 'SHOW_SEASON'), ('Holey Moley', '12-17', 'SHOW_SEASON'), ('Miniforce X', '12-17', 'SHOW_SEASON'), ('Om Nom Stories', '12-17', 'SHOW_SEASON'), ('LOL: Last One Laughing Poland - XMAS Special', '12-17', 'SHOW_SEASON'), ('Rescue Team', '12-17', 'SHOW_SEASON'), ('Call Me Bae', '12-16', 'S",
-  "JW arrivals ['prv'] series: not on TMDB (3, shown as title-only cards): ['LOL: Last One Laughing Poland - XMAS Special', 'Rescue Team', 'Baby Genius']",
-  "TV new series ['prv']: 22 shows; [('12-11', 345397, 'NEW SHOW'), ('12-05', 258862, 'NEW SHOW'), ('12-04', 336787, 'NEW SHOW'), ('12-03', 344635, 'NEW SHOW'), ('12-02', 344424, 'NEW SHOW'), ('11-30', 337600, 'NEW SHOW')]",
   "Prime Video : FlixPatrol data not available",
-  "JW top Prime Video movie: ['Jailer 2', 'Nayyi Navelli', 'How to Have Sex', 'Mirzapur: The Movie', 'Dune', 'The Vvaan: Force of the Forrest', 'Drishyam 3', 'Vibe', 'Mayookha', 'Premada Oorali']",
+  "Prime Video : JustWatch package not found",
   "Prime Video : FlixPatrol data not available",
-  "JW top Prime Video series: ['Panchayat', 'FROM', 'Off Campus', 'The Mentalist', 'Mirzapur', 'Campus Diaries', 'The Lord of the Rings: The Rings of Power', 'Suzhal - The Vortex', 'Campus Drivers', 'Maxton Hall – The World Between Us']",
-  "JioHotstar | JW used: ['jhs'] | TMDB ids: ['2336'] | JW names like it: ['JioHotstar=jhs']",
+  "Prime Video : JustWatch package not found",
+  "JioHotstar | JW used: [] | TMDB ids: ['2336'] | JW names like it: []",
+  "JustWatch package not found for JioHotstar",
   "FlixPatrol jiohotstar HTTP 403",
   "FlixPatrol hotstar HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 254, 'SHOW_SEASON': 43}",
-  "JW arrivals ['jhs'] movie: 1194 titles in 60 days",
-  "JW arrivals ['jhs'] movie: not on TMDB (2, shown as title-only cards): ['The Game Awards 2026', 'The Game Awards 2026']",
-  "JW arrivals ['jhs'] series: 499 titles in 60 days",
-  "JW arrivals ['jhs'] series raw: [('The Court', '12-18', 'SHOW_SEASON'), ('The Circle', '12-18', 'SHOW_SEASON'), ('ted: the animated series', '12-18', 'SHOW_SEASON'), ('My Favorite Murder', '12-18', 'SHOW_SEASON'), ('Part-Timers', '12-18', 'SHOW_SEASON'), ('Gangaa', '12-18', 'SHOW_SEASON'), ('Survivor', '12-18', 'SHOW_SEASON'), ('The Real Housewives of Salt Lake City', '12-17', 'SHOW_SEASON')]",
-  "TV new series ['jhs']: 25 shows; [('12-17', 291074, 'NEW SHOW'), ('12-09', 345210, 'NEW SHOW'), ('12-03', 342644, 'NEW SHOW'), ('11-27', 342384, 'NEW SHOW'), ('11-24', 340836, 'NEW SHOW'), ('11-23', 290826, 'NEW SHOW')]",
   "JioHotstar : FlixPatrol data not available",
-  "JW top JioHotstar movie: ['Ramayana: Rise of a Legend', 'Mookuthi Amman 2', 'Pradhama Drishtiya Kuttakkar', 'How to Have Sex', 'Obsession', 'Mayookha', 'Tell Me What You Want', 'Avengers Endgame: Encore', \"I'm Game\", 'X-Men']",
-  "item failed in2-jiohotstar-top-movie 1786842 404 Client Error: Not Found for url: https://api.themoviedb.org/3/movie/1786842?append_to_response=external_ids%2Crelease_dates%2Cimages&language=en-US&include_image_language=en%2Cnull%2Chi%2Cbn%2Cta%2Cte%2Cml%2Ckn%2Cmr%2Cpa%2Cgu%2Cur%2Cor%2Cas%2Cko%2Cja%2Czh%2Cth%2Cid%2Ces%2Cfr%2Cde%2Cit%2Cpt%2Cru%2Ctr%2Car&api_key=HIDDEN",
+  "JioHotstar : JustWatch package not found",
   "JioHotstar : FlixPatrol data not available",
-  "JW top JioHotstar series: ['Bigg Boss', 'Loki', 'Student of the Year: After Dark', 'Game of Thrones', 'MobLand', 'VisionQuest', 'Broken But Beautiful', 'Tôkyô Ribenjâzu', 'Percy Jackson and the Olympians', 'Tulsa King']",
-  "Crunchyroll | JW used: ['cru'] | TMDB ids: ['283'] | JW names like it: ['Crunchyroll=cru']",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 267, 'SHOW_SEASON': 63}",
-  "JW arrivals ['cru'] movie: 20 titles in 60 days",
-  "JW arrivals ['cru'] series: 333 titles in 60 days",
-  "JW arrivals ['cru'] series raw: [('The Exiled Heavy Knight Knows How to Game the System', '12-18', 'SHOW_SEASON'), ('Hyouken no Majutsushi ga Sekai wo Suberu', '12-18', 'SHOW_SEASON'), ('Your Lie in April', '12-18', 'SHOW_SEASON'), ('Umamusume: Pretty Derby', '12-18', 'SHOW_SEASON'), ('Rail Romanesque', '12-18', 'SHOW_SEASON'), (\"Ulysses: Jeanne d'Arc and the Alchemist Knight\", '12-18', 'SHOW_SEAS",
-  "TV new series ['cru']: 0 shows; []",
-  "JW top Crunchyroll movie: ['Demon Slayer: Kimetsu no Yaiba Infinity Castle', 'Your Name.', 'Chainsaw Man - The Movie: Reze Arc', 'Jujutsu Kaisen 0', 'Suzume', 'A Silent Voice: The Movie', 'The Garden of Words', 'Weathering with You', 'In This Corner of the World', '5 Centimeters per Second']",
-  "JW top Crunchyroll series: ['Black Clover', 'Tôkyô Ribenjâzu', 'One Piece', 'Naruto: Shippûden', 'Jujutsu Kaisen', 'Kimetsu no Yaiba', 'Classroom of the Elite', 'Solo Leveling', 'Naruto', 'Dragon Ball Super: Beerus']",
+  "JioHotstar : JustWatch package not found",
+  "Crunchyroll | JW used: [] | TMDB ids: ['283'] | JW names like it: []",
+  "JustWatch package not found for Crunchyroll",
+  "no data for Crunchyroll new movie",
+  "Crunchyroll : JustWatch package not found",
+  "Crunchyroll : JustWatch package not found",
   "MX Player : jw_packages not in JW's package list (used anyway): ['mni']",
-  "MX Player | JW used: ['mni'] | TMDB ids: ['515', '1898'] | JW names like it: ['MX Player=mxp']",
+  "MX Player | JW used: ['mni'] | TMDB ids: ['515', '1898'] | JW names like it: []",
   "FlixPatrol mx-player HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 272, 'SHOW_SEASON': 96}",
-  "JW arrivals ['mni'] movie: 80 titles in 90 days",
-  "JW arrivals ['mni'] series: 117 titles in 90 days",
-  "JW arrivals ['mni'] series raw: [('Deep Affection Eyes', '12-17', 'SHOW_SEASON'), ('Stories by Rabindranath Tagore', '12-15', 'SHOW_SEASON'), ('Numbers: Watchdogs in the Building Forest', '12-14', 'SHOW_SEASON'), ('Arafta (Bound By Fate)', '12-14', 'SHOW_SEASON'), ('Confidence Queen', '12-14', 'SHOW_SEASON'), ('Janani', '12-14', 'SHOW_SEASON'), ('Udan Patolas', '12-12', 'SHOW_SEASON'), ('Too Young",
-  "JW arrivals ['mni'] series: not on TMDB (3, shown as title-only cards): ['Janani', 'Janani', 'Paapnaashini Ganga']",
-  "TV new series ['mni']: 4 shows; [('12-02', 344424, 'NEW SHOW'), ('11-26', 343711, 'NEW SHOW'), ('10-22', 339517, 'NEW SHOW'), ('10-07', 337653, 'NEW SHOW')]",
+  "JW new-arrivals failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW new-arrivals failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW new-arrivals failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW new-arrivals failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW introspection failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals ['mni'] movie: 0 titles in 90 days",
+  "JustWatch recent failed 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JustWatch popular failed 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW arrivals ['mni'] series: 0 titles in 90 days",
+  "JW arrivals ['mni'] series raw: []",
+  "JW ObjectType introspection failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW recent shows failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "TV new series ['mni']: 2 shows; [('11-26', 343711, 'NEW SHOW'), ('10-22', 339517, 'NEW SHOW')]",
   "MX Player : FlixPatrol data not available",
-  "JW top MX Player movie: ['Jailer', 'Drishyam 2', 'B.A. Pass', 'Adipurush', 'Radhe Shyam', 'Pushpa: The Rise', 'Maharshi', 'Agent Sai Srinivasa Athreya', 'Sita Ramam', 'Jawaani Jaaneman']",
+  "MX Player movie from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "MX Player : FlixPatrol data not available",
-  "JW top MX Player series: ['Campus Diaries', 'Broken But Beautiful', 'Campus Beats', 'Tadap', 'Pokémon', 'Jujutsu Kaisen', 'Kimetsu no Yaiba', 'Classroom of the Elite', 'Aashram', 'Arafta (Bound By Fate)']",
-  "SonyLIV | JW used: ['snl'] | TMDB ids: ['237'] | JW names like it: ['Sony Liv=snl', 'Sonyliv Amazon Channel=sol']",
+  "MX Player series from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "SonyLIV | JW used: [] | TMDB ids: ['237'] | JW names like it: []",
+  "JustWatch package not found for SonyLIV",
   "FlixPatrol sony-liv HTTP 403",
   "FlixPatrol sonyliv HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 283, 'SHOW_SEASON': 98}",
-  "JW arrivals ['snl'] movie: 482 titles in 90 days",
-  "JW arrivals ['snl'] series: 118 titles in 90 days",
-  "JW arrivals ['snl'] series raw: [('Kaun Banega Crorepati', '12-17', 'SHOW_SEASON'), ('Story of Things', '12-16', 'SHOW_SEASON'), ('Gleipnir', '12-16', 'SHOW_SEASON'), ('BUCCHIGIRI?!', '12-16', 'SHOW_SEASON'), ('NARUTO Spin-Off: Rock Lee & His Ninja Pals', '12-16', 'SHOW_SEASON'), ('Eromanga Sensei', '12-16', 'SHOW_SEASON'), ('Wandering Witch: The Journey of Elaina', '12-16', 'SHOW_SEASON'), (\"BOFU",
-  "TV new series ['snl']: 8 shows; [('12-14', 339001, 'NEW SHOW'), ('11-23', 339004, 'NEW SHOW'), ('11-18', 338656, 'NEW SHOW'), ('10-24', 338687, 'NEW SHOW'), ('10-19', 338683, 'NEW SHOW'), ('10-19', 339213, 'NEW SHOW')]",
   "SonyLIV : FlixPatrol data not available",
-  "JW top SonyLIV movie: ['Hanuman Ansh', 'Parivarik ManuRanjan', 'Anbil Avan', 'Aaram', 'DC', 'Backrooms', 'Spider-Man: No Way Home', 'DeSu7', 'Immortal', 'Demon Slayer: Kimetsu no Yaiba Infinity Castle']",
+  "SonyLIV : JustWatch package not found",
   "SonyLIV : FlixPatrol data not available",
-  "JW top SonyLIV series: ['Black Clover', 'Tôkyô Ribenjâzu', 'One Piece', 'Naruto: Shippûden', 'Jujutsu Kaisen', 'Gullak', 'Naruto', 'Kusuriya no hitorigoto', 'Scam 1992: The Harshad Mehta Story', 'Maharani']",
-  "Zee5 | JW used: ['zee'] | TMDB ids: ['232'] | JW names like it: ['Zee5=zee']",
+  "SonyLIV : JustWatch package not found",
+  "Zee5 | JW used: [] | TMDB ids: ['232'] | JW names like it: []",
+  "JustWatch package not found for Zee5",
   "FlixPatrol zee5 HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 295, 'SHOW_SEASON': 110}",
-  "JW arrivals ['zee'] movie: 810 titles in 60 days",
-  "JW arrivals ['zee'] movie: not on TMDB (21, shown as title-only cards): ['Soyrik', 'Soyrik', 'Anbirku En Ondrai Azhuthavum', 'Anbirku En Ondrai Azhuthavum', '3 Villains', '3 Villains', 'Kaasagi Kanasina Kaagada', 'The Dude and the White Rose']",
-  "JW arrivals ['zee'] series: 194 titles in 60 days",
-  "JW arrivals ['zee'] series raw: [('Muthassi', '12-17', 'SHOW_SEASON'), ('Sa Re Ga Ma Pa 2026', '12-17', 'SHOW_SEASON'), ('Mahalakshmi', '12-17', 'SHOW_SEASON'), ('Jayammu NischayammuRaa with Jagapathi', '12-17', 'SHOW_SEASON'), ('Jagadhatri', '12-17', 'SHOW_SEASON'), ('Vasudha', '12-17', 'SHOW_SEASON'), ('Home Minister', '12-17', 'SHOW_SEASON'), ('Kamali', '12-17', 'SHOW_SEASON')]",
-  "JW arrivals ['zee'] series: not on TMDB (4, shown as title-only cards): ['Raktha Sambandham', 'Lakshmi Niwas', 'Gettimelam', 'LOL Salaam']",
-  "TV new series ['zee']: 7 shows; [('12-11', 345626, 'NEW SHOW'), ('11-30', 344355, 'NEW SHOW'), ('11-27', 342403, 'NEW SHOW'), ('11-20', 342646, 'NEW SHOW'), ('11-05', 344773, 'NEW SHOW'), ('10-30', 340453, 'NEW SHOW')]",
   "Zee5 : FlixPatrol data not available",
-  "JW top Zee5 movie: ['The Odyssey', 'Spider-Man: Brand New Day', 'Heart of the Beast', 'Obsession', 'The Invite', 'Resident Evil', 'Jana Nayagan', 'The Social Reckoning', 'Fifty Shades of Grey', 'Other Mommy']",
+  "Zee5 : JustWatch package not found",
   "Zee5 : FlixPatrol data not available",
-  "JW top Zee5 series: ['Aindham Vedham', 'Broken But Beautiful', 'Rudravanam PS', 'Gyaarah Gyaarah', 'Rangbaaz', 'Janaawar: The Beast Within', 'Naagin', 'Teen Tigada', 'Shubh Shagun Shehnaaiyan', 'Mithya']",
-  "Apple TV+ | JW used: ['atp'] | TMDB ids: ['350'] | JW names like it: ['Apple TV=atp', 'Apple TV Store=itu', 'MLS on Apple TV=mls', 'Lionsgate Play Apple TV Channel=lpa']",
+  "Zee5 : JustWatch package not found",
+  "Apple TV+ : jw_packages not in JW's package list (used anyway): ['atp']",
+  "Apple TV+ | JW used: ['atp'] | TMDB ids: ['350'] | JW names like it: []",
   "FlixPatrol apple-tv HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 299, 'SHOW_SEASON': 119}",
-  "JW arrivals ['atp'] movie: 20 titles in 120 days",
-  "JW arrivals ['atp'] series: 28 titles in 120 days",
-  "JW arrivals ['atp'] series raw: [('12 12 12', '12-18', 'SHOW_SEASON'), ('TIMBERLAKE', '12-18', 'SHOW_SEASON'), ('Nocturne', '12-18', 'SHOW_SEASON'), ('Awkwafina: The Unlikely Cook', '12-18', 'SHOW_SEASON'), ('Bad Monkey', '12-16', 'SHOW_SEASON'), ('Stick', '12-16', 'SHOW_SEASON'), ('12 12 12', '12-11', 'SHOW_SEASON'), ('TIMBERLAKE', '12-11', 'SHOW_SEASON')]",
+  "JW arrivals ['atp'] movie: 0 titles in 120 days",
+  "JW arrivals ['atp'] series: 0 titles in 120 days",
+  "JW arrivals ['atp'] series raw: []",
+  "JW recent shows failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "TV new series ['atp']: 7 shows; [('12-10', 343253, 'NEW SHOW'), ('11-12', 254630, 'NEW SHOW'), ('11-06', 306179, 'NEW SHOW'), ('10-29', 292741, 'NEW SHOW'), ('09-22', 250203, 'NEW SHOW'), ('09-09', 258230, 'NEW SHOW')]",
   "Apple TV+ : FlixPatrol data not available",
-  "JW top Apple TV+ movie: ['Way of the Warrior Kid', 'F1', 'Tenzing', 'The Gorge', 'Mayday', 'Matchbox the Movie', 'Minority Report', 'Men in Black', 'Being Heumann', 'Tetris']",
+  "Apple TV+ movie from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "Apple TV+ : FlixPatrol data not available",
-  "JW top Apple TV+ series: ['12 12 12', 'Nocturne', 'Silo', \"Widow's Bay\", 'Slow Horses', 'Monarch: Legacy of Monsters', 'Ted Lasso', 'Bad Monkey', 'Dark Matter', 'Stick']",
-  "Hoichoi | JW used: ['hoc'] | TMDB ids: ['315'] | JW names like it: ['Hoichoi=hoc']",
-  "JW arrivals ['hoc'] movie: 0 titles in 120 days",
-  "JW arrivals ['hoc'] series: 0 titles in 120 days",
-  "JW arrivals ['hoc'] series raw: []",
-  "JW ObjectType introspection failed: 'NoneType' object is not subscriptable",
-  "JW probe SHOW_SEASON: 4 items [('Unaccustomed Earth', 'SHOW_SEASON'), ('Dragon Ball Super: Beerus', 'SHOW_SEASON'), ('Allegedly with Ellison Barber', 'SHOW_SEASON'), ('Hide and See!', 'SHOW_SEASON')]",
-  "JW probe SHOW_EPISODE: 15 items [('Unaccustomed Earth', 'SHOW_SEASON'), ('Dragon Ball Super: Beerus', 'SHOW_SEASON'), ('Allegedly with Ellison Barber', 'SHOW_SEASON'), ('ENE Repeat', 'MOVIE')]",
-  "TV new series ['hoc']: 1 shows; [('10-02', 337078, 'NEW SHOW')]",
-  "JW top Hoichoi movie: ['Bibaho Diaries', 'Chaalchitro: The Frame Fatale', 'The Eken: Benaras e Bibhishika', 'Vinci Da', 'Chaamp', 'Shontaan', 'Trailer', 'Bagha Jatin', 'Khawto', 'Habji Gabji']",
-  "JW top Hoichoi series: ['Crime Of Desire', 'Mismatch', 'Japani Toy', 'Parnashavarir Shaap', 'Mandaar', 'Charitraheen', 'Mohomaya', 'Birangana', 'Bonyo Premer Golpo', 'Sampurna']",
-  "item failed in2-hoichoi-top-series 111744 404 Client Error: Not Found for url: https://api.themoviedb.org/3/tv/111744?append_to_response=external_ids%2Ccontent_ratings%2Cimages&language=en-US&include_image_language=en%2Cnull%2Chi%2Cbn%2Cta%2Cte%2Cml%2Ckn%2Cmr%2Cpa%2Cgu%2Cur%2Cor%2Cas%2Cko%2Cja%2Czh%2Cth%2Cid%2Ces%2Cfr%2Cde%2Cit%2Cpt%2Cru%2Ctr%2Car&api_key=HIDDEN",
-  "Hoichoi Top 10: only 9/10 cards built (candidates: 10)"
+  "Apple TV+ series from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "Hoichoi | JW used: [] | TMDB ids: ['315'] | JW names like it: []",
+  "JustWatch package not found for Hoichoi",
+  "Hoichoi : JustWatch package not found",
+  "Hoichoi : JustWatch package not found"
  ]
 }
