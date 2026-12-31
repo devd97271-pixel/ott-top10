@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31 03:24 IST",
+ "updated": "2026-12-31 07:48 IST",
  "catalogs": {
   "in2-cinema-now": {
    "name": "Now Showing in Cinema",
    "source": "tmdb",
-   "items": 54
+   "items": 57
   },
   "in2-cinema-upcoming": {
    "name": "Upcoming in Cinema",
    "source": "tmdb",
-   "items": 57
+   "items": 59
   },
   "in2-netflix-new-movie": {
    "name": "Netflix New Release",
@@ -34,7 +34,7 @@
   "in2-prime-video-new-movie": {
    "name": "Prime Video New Release",
    "source": "justwatch-new",
-   "items": 34
+   "items": 37
   },
   "in2-prime-video-new-series": {
    "name": "Prime Video New Release",
@@ -183,13 +183,13 @@
   },
   "in2-hoichoi-top-movie": {
    "name": "Hoichoi Top 10",
-   "source": "justwatch-top",
+   "source": "tmdb-popular",
    "items": 10
   },
   "in2-hoichoi-top-series": {
    "name": "Hoichoi Top 10",
-   "source": "justwatch-top",
-   "items": 9
+   "source": "tmdb-popular",
+   "items": 10
   }
  },
  "notes": [
@@ -198,13 +198,13 @@
   "BookMyShow failed: BookMyShow HTTP 403",
   "Netflix | JW used: ['nfx'] | TMDB ids: ['8'] | JW names like it: ['Netflix=nfx', 'Netflix Kids=nfk']",
   "FlixPatrol netflix HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 30}",
-  "JW arrivals types after retry: {'MOVIE': 48, 'SHOW_SEASON': 12}",
-  "JW arrivals ['nfx'] movie: 868 titles in 60 days",
-  "JW arrivals ['nfx'] series: 268 titles in 60 days",
-  "JW arrivals ['nfx'] series raw: [('Good Morning STARTO', '12-30', 'SHOW_SEASON'), ('Too Hot to Handle: Germany', '12-30', 'SHOW_SEASON'), ('The Later Daters', '12-30', 'SHOW_SEASON'), ('Boss', '12-30', 'SHOW_SEASON'), ('Love Your Enemy', '12-30', 'SHOW_SEASON'), ('Blippi', '12-30', 'SHOW_SEASON'), ('The Fable', '12-29', 'SHOW_SEASON'), ('WWE Raw', '12-29', 'SHOW_SEASON')]",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 33}",
+  "JW arrivals types after retry: {'MOVIE': 54, 'SHOW_SEASON': 14}",
+  "JW arrivals ['nfx'] movie: 874 titles in 60 days",
+  "JW arrivals ['nfx'] series: 270 titles in 60 days",
+  "JW arrivals ['nfx'] series raw: [('Avatar: The Last Airbender', '12-31', 'SHOW_SEASON'), ('Avatar: The Last Airbender', '12-31', 'SHOW_SEASON'), ('Good Morning STARTO', '12-30', 'SHOW_SEASON'), ('Too Hot to Handle: Germany', '12-30', 'SHOW_SEASON'), ('The Later Daters', '12-30', 'SHOW_SEASON'), ('Boss', '12-30', 'SHOW_SEASON'), ('Love Your Enemy', '12-30', 'SHOW_SEASON'), ('Blippi', '12-30', 'SHOW",
   "JW arrivals ['nfx'] series: not on TMDB (3, shown as title-only cards): ['Coulda Been Daddy', 'Coulda Been Records Auditions', 'Coulda Been Records Auditions']",
-  "TV new series ['nfx']: 63 shows; [('12-29', 344317, 'NEW SHOW'), ('12-18', 344510, 'NEW SHOW'), ('12-18', 342511, 'NEW SHOW'), ('12-18', 305520, 'NEW SHOW'), ('12-18', 346145, 'NEW SHOW'), ('12-18', 330808, 'NEW SHOW')]",
+  "TV new series ['nfx']: 61 shows; [('12-29', 344317, 'NEW SHOW'), ('12-18', 344510, 'NEW SHOW'), ('12-18', 342511, 'NEW SHOW'), ('12-18', 305520, 'NEW SHOW'), ('12-18', 346145, 'NEW SHOW'), ('12-18', 330808, 'NEW SHOW')]",
   "Netflix : FlixPatrol data not available",
   "JW top Netflix movie: ['365 dni', 'Scene', 'Aakasamlo Oka Tara', 'Drishyam: The Conclusion', 'Hanuman Ansh', 'Spider-Man: Brand New Day', 'O.M: Operation Mole', 'Dune', 'Pradhama Drishtiya Kuttakkar', 'Prahaar: The Untold Story of Ujjwal Nikam']",
   "Tudum series: approx match for O Saathi Re: The Shape of Desire",
@@ -215,10 +215,10 @@
   "JW top Netflix series: ['FROM', 'Dark', 'The Mentalist', 'Black Clover', 'Dhindora', 'The Body', 'Money Heist', 'Akka', 'O Saathi Re', 'She']",
   "Prime Video | JW used: ['prv'] | TMDB ids: ['119'] | JW names like it: ['Amazon Prime Video=prv']",
   "FlixPatrol amazon-prime HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 91, 'SHOW_SEASON': 12}",
-  "JW arrivals ['prv'] movie: 1144 titles in 60 days",
-  "JW arrivals ['prv'] series: 344 titles in 60 days",
-  "JW arrivals ['prv'] series raw: [('Baywatch', '12-30', 'SHOW_SEASON'), ('Handyman Hal', '12-30', 'SHOW_SEASON'), ('Graduation', '12-29', 'SHOW_SEASON'), ('Tabbar', '12-29', 'SHOW_SEASON'), ('Baywatch', '12-29', 'SHOW_SEASON'), ('Karakuri Circus', '12-29', 'SHOW_SEASON'), ('Chamak', '12-29', 'SHOW_SEASON'), ('Blue Bloods', '12-29', 'SHOW_SEASON')]",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 100, 'SHOW_SEASON': 14}",
+  "JW arrivals ['prv'] movie: 1150 titles in 60 days",
+  "JW arrivals ['prv'] series: 347 titles in 60 days",
+  "JW arrivals ['prv'] series raw: [(\"What's Wrong with Secretary Kim\", '12-31', 'SHOW_SEASON'), ('Sergio Ramos', '12-31', 'SHOW_SEASON'), (\"The Killer's Shopping List\", '12-31', 'SHOW_SEASON'), ('Baywatch', '12-30', 'SHOW_SEASON'), ('Handyman Hal', '12-30', 'SHOW_SEASON'), ('Graduation', '12-29', 'SHOW_SEASON'), ('Tabbar', '12-29', 'SHOW_SEASON'), ('Baywatch', '12-29', 'SHOW_SEASON')]",
   "JW arrivals ['prv'] series: not on TMDB (1, shown as title-only cards): ['Astra Force']",
   "TV new series ['prv']: 18 shows; [('12-11', 345397, 'NEW SHOW'), ('12-05', 258862, 'NEW SHOW'), ('12-04', 336787, 'NEW SHOW'), ('12-03', 344635, 'NEW SHOW'), ('12-02', 344424, 'NEW SHOW'), ('11-30', 337600, 'NEW SHOW')]",
   "Prime Video : FlixPatrol data not available",
@@ -228,11 +228,11 @@
   "JioHotstar | JW used: ['jhs'] | TMDB ids: ['2336'] | JW names like it: ['JioHotstar=jhs']",
   "FlixPatrol jiohotstar HTTP 403",
   "FlixPatrol hotstar HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 140, 'SHOW_SEASON': 29}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 152, 'SHOW_SEASON': 34}",
   "JW arrivals ['jhs'] movie: 420 titles in 60 days",
   "JW arrivals ['jhs'] movie: not on TMDB (8, shown as title-only cards): ['Majanuaa', 'Ghatak', 'Mere Meet Re', 'Majanuaa', 'Ghatak', 'Mere Meet Re', 'Nata Bhayankara', 'Nata Bhayankara']",
   "JW arrivals ['jhs'] series: 262 titles in 60 days",
-  "JW arrivals ['jhs'] series raw: [('Kireedam', '12-30', 'SHOW_SEASON'), ('Gangaa', '12-30', 'SHOW_SEASON'), ('The Real Housewives of New York City', '12-30', 'SHOW_SEASON'), ('Mr & Mrs Office', '12-29', 'SHOW_SEASON'), ('Only Murders in the Building', '12-29', 'SHOW_SEASON'), ('Making Magic', '12-29', 'SHOW_SEASON'), (\"Harlan Coben's Final Twist\", '12-29', 'SHOW_SEASON'), ('The Simpsons', '12-29', ",
+  "JW arrivals ['jhs'] series raw: [('Kireedam', '12-30', 'SHOW_SEASON'), ('The Real Housewives of New York City', '12-30', 'SHOW_SEASON'), ('Gangaa', '12-30', 'SHOW_SEASON'), ('Mr & Mrs Office', '12-29', 'SHOW_SEASON'), ('Only Murders in the Building', '12-29', 'SHOW_SEASON'), ('Making Magic', '12-29', 'SHOW_SEASON'), (\"Harlan Coben's Final Twist\", '12-29', 'SHOW_SEASON'), ('The Simpsons', '12-29', ",
   "TV new series ['jhs']: 20 shows; [('12-26', 343816, 'NEW SHOW'), ('12-25', 224377, 'NEW SHOW'), ('12-21', 346490, 'NEW SHOW'), ('12-18', 296244, 'NEW SHOW'), ('12-17', 291074, 'NEW SHOW'), ('12-14', 341964, 'NEW SHOW')]",
   "JioHotstar : FlixPatrol data not available",
   "JW top JioHotstar movie: ['Ramayana: Rise of a Legend', 'Mookuthi Amman 2', 'Pradhama Drishtiya Kuttakkar', 'How to Have Sex', 'Obsession', 'Tell Me What You Want', 'Itllu Arjuna', 'Avengers Endgame: Encore', 'One Night Only', 'X-Men']",
@@ -240,20 +240,20 @@
   "JioHotstar : FlixPatrol data not available",
   "JW top JioHotstar series: ['Bigg Boss', 'Harry Potter', 'Loki', 'Game of Thrones', 'MobLand', 'Broken But Beautiful', 'Tôkyô Ribenjâzu', 'VisionQuest', 'Kaisi Yeh Yaariyan', 'Only Murders in the Building']",
   "Crunchyroll | JW used: ['cru'] | TMDB ids: ['283'] | JW names like it: ['Crunchyroll=cru']",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 146, 'SHOW_SEASON': 42}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 158, 'SHOW_SEASON': 47}",
   "JW arrivals ['cru'] movie: 12 titles in 60 days",
-  "JW arrivals ['cru'] series: 314 titles in 60 days",
-  "JW arrivals ['cru'] series raw: [('Chitose Is in the Ramune Bottle', '12-29', 'SHOW_SEASON'), ('PSYREN', '12-29', 'SHOW_SEASON'), ('The Classroom of a Black Cat and a Witch', '12-29', 'SHOW_SEASON'), (\"Frieren: Beyond Journey's End\", '12-28', 'SHOW_SEASON'), ('Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!', '12-28', 'SHOW_SEASON'), (\"So What's Wrong with Getting Reborn as a Gobl",
+  "JW arrivals ['cru'] series: 315 titles in 60 days",
+  "JW arrivals ['cru'] series raw: [('Tantei wa Mou, Shindeiru.', '12-31', 'SHOW_SEASON'), ('Chitose Is in the Ramune Bottle', '12-29', 'SHOW_SEASON'), ('PSYREN', '12-29', 'SHOW_SEASON'), ('The Classroom of a Black Cat and a Witch', '12-29', 'SHOW_SEASON'), (\"Frieren: Beyond Journey's End\", '12-28', 'SHOW_SEASON'), ('Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!', '12-28', 'SHOW_SE",
   "TV new series ['cru']: 1 shows; [('12-27', 341099, 'NEW SHOW')]",
   "JW top Crunchyroll movie: ['Demon Slayer: Kimetsu no Yaiba Infinity Castle', 'Your Name.', 'Jujutsu Kaisen 0', 'Chainsaw Man - The Movie: Reze Arc', 'Suzume', 'A Silent Voice: The Movie', '5 Centimeters per Second', 'The Garden of Words', 'Weathering with You', 'In This Corner of the World']",
   "JW top Crunchyroll series: ['Black Clover', 'Tôkyô Ribenjâzu', 'Jujutsu Kaisen', 'One Piece', 'Kimetsu no Yaiba', 'Classroom of the Elite', 'Naruto: Shippûden', 'Solo Leveling', 'Naruto', 'Kusuriya no hitorigoto']",
   "MX Player : jw_packages not in JW's package list (used anyway): ['mni']",
   "MX Player | JW used: ['mni'] | TMDB ids: ['515', '1898'] | JW names like it: ['MX Player=mxp']",
   "FlixPatrol mx-player HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 148, 'SHOW_SEASON': 48}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 160, 'SHOW_SEASON': 54}",
   "JW arrivals ['mni'] movie: 84 titles in 90 days",
-  "JW arrivals ['mni'] series: 127 titles in 90 days",
-  "JW arrivals ['mni'] series raw: [('Easygoing Territory Defense by the Optimistic Lord', '12-30', 'SHOW_SEASON'), ('Something About 1%', '12-29', 'SHOW_SEASON'), ('Black Torch', '12-29', 'SHOW_SEASON'), ('Dine with Love', '12-29', 'SHOW_SEASON'), ('Miss Lucky Go!', '12-28', 'SHOW_SEASON'), ('Dhartiputra Nandini', '12-28', 'SHOW_SEASON'), ('Rasbhari', '12-27', 'SHOW_SEASON'), ('Campus Beats', '12-24",
+  "JW arrivals ['mni'] series: 128 titles in 90 days",
+  "JW arrivals ['mni'] series raw: [('Bhai Behen vs the World', '12-31', 'SHOW_SEASON'), ('Easygoing Territory Defense by the Optimistic Lord', '12-30', 'SHOW_SEASON'), ('Something About 1%', '12-29', 'SHOW_SEASON'), ('Black Torch', '12-29', 'SHOW_SEASON'), ('Dine with Love', '12-29', 'SHOW_SEASON'), ('Miss Lucky Go!', '12-28', 'SHOW_SEASON'), ('Dhartiputra Nandini', '12-28', 'SHOW_SEASON'), ('Rasbha",
   "JW arrivals ['mni'] series: not on TMDB (3, shown as title-only cards): ['Janani', 'Janani', 'Janani']",
   "TV new series ['mni']: 4 shows; [('12-02', 344424, 'NEW SHOW'), ('11-26', 343711, 'NEW SHOW'), ('10-22', 339517, 'NEW SHOW'), ('10-07', 337653, 'NEW SHOW')]",
   "MX Player : FlixPatrol data not available",
@@ -263,7 +263,7 @@
   "SonyLIV | JW used: ['snl'] | TMDB ids: ['237'] | JW names like it: ['Sony Liv=snl', 'Sonyliv Amazon Channel=sol']",
   "FlixPatrol sony-liv HTTP 403",
   "FlixPatrol sonyliv HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 150, 'SHOW_SEASON': 54}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 162, 'SHOW_SEASON': 61}",
   "JW arrivals ['snl'] movie: 498 titles in 90 days",
   "JW arrivals ['snl'] series: 126 titles in 90 days",
   "JW arrivals ['snl'] series raw: [('Deadly 60', '12-30', 'SHOW_SEASON'), ('Indian Idol', '12-27', 'SHOW_SEASON'), ('Lo Chudail Chali Sasural', '12-26', 'SHOW_SEASON'), ('Deadly 60', '12-26', 'SHOW_SEASON'), ('Family Full House with Rohit Sharma', '12-26', 'SHOW_SEASON'), (\"China's Wild Guangdong\", '12-25', 'SHOW_SEASON'), ('Berserk of Gluttony', '12-25', 'SHOW_SEASON'), ('Madam Police', '12-20', 'S",
@@ -274,7 +274,7 @@
   "JW top SonyLIV series: ['Black Clover', 'Tôkyô Ribenjâzu', 'Jujutsu Kaisen', 'One Piece', 'Naruto: Shippûden', 'Naruto', 'Gullak', 'Kusuriya no hitorigoto', 'Indian Idol', 'Scam 1992: The Harshad Mehta Story']",
   "Zee5 | JW used: ['zee'] | TMDB ids: ['232'] | JW names like it: ['Zee5=zee']",
   "FlixPatrol zee5 HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 150, 'SHOW_SEASON': 55}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 162, 'SHOW_SEASON': 62}",
   "JW arrivals ['zee'] movie: 814 titles in 60 days",
   "JW arrivals ['zee'] movie: not on TMDB (12, shown as title-only cards): ['Soyrik', 'Soyrik', 'Anbirku En Ondrai Azhuthavum', 'Anbirku En Ondrai Azhuthavum', '3 Villains', '3 Villains', 'Kaasagi Kanasina Kaagada', 'The Dude and the White Rose']",
   "JW arrivals ['zee'] series: 197 titles in 60 days",
@@ -288,7 +288,7 @@
   "item failed in2-zee5-top-series 206995 404 Client Error: Not Found for url: https://api.themoviedb.org/3/tv/206995?append_to_response=external_ids%2Ccontent_ratings%2Cimages&language=en-US&include_image_language=en%2Cnull%2Chi%2Cbn%2Cta%2Cte%2Cml%2Ckn%2Cmr%2Cpa%2Cgu%2Cur%2Cor%2Cas%2Cko%2Cja%2Czh%2Cth%2Cid%2Ces%2Cfr%2Cde%2Cit%2Cpt%2Cru%2Ctr%2Car&api_key=HIDDEN",
   "Apple TV+ | JW used: ['atp'] | TMDB ids: ['350'] | JW names like it: ['Apple TV=atp', 'Apple TV Store=itu', 'MLS on Apple TV=mls', 'Lionsgate Play Apple TV Channel=lpa']",
   "FlixPatrol apple-tv HTTP 403",
-  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 150, 'SHOW_SEASON': 61}",
+  "JW arrivals: no series in combined feed, retrying with SHOW only. types: {'MOVIE': 162, 'SHOW_SEASON': 68}",
   "JW arrivals ['atp'] movie: 20 titles in 120 days",
   "JW arrivals ['atp'] series: 32 titles in 120 days",
   "JW arrivals ['atp'] series raw: [('Bad Monkey', '12-30', 'SHOW_SEASON'), ('Stick', '12-30', 'SHOW_SEASON'), ('Nocturne', '12-23', 'SHOW_SEASON'), ('Stick', '12-23', 'SHOW_SEASON'), ('Bad Monkey', '12-23', 'SHOW_SEASON'), ('12 12 12', '12-23', 'SHOW_SEASON'), ('TIMBERLAKE', '12-23', 'SHOW_SEASON'), ('12 12 12', '12-18', 'SHOW_SEASON')]",
@@ -299,15 +299,15 @@
   "JW top Apple TV+ series: ['12 12 12', 'Nocturne', 'Silo', \"Widow's Bay\", 'Slow Horses', 'Bad Monkey', 'Monarch: Legacy of Monsters', 'Stick', 'Ted Lasso', 'Severance']",
   "Hoichoi | JW used: ['hoc'] | TMDB ids: ['315'] | JW names like it: ['Hoichoi=hoc']",
   "JW arrivals ['hoc'] movie: 0 titles in 120 days",
+  "JustWatch popular failed 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "JW arrivals ['hoc'] series: 0 titles in 120 days",
   "JW arrivals ['hoc'] series raw: []",
-  "JW ObjectType introspection failed: 'NoneType' object is not subscriptable",
-  "JW probe SHOW_SEASON: 6 items [('Good Morning STARTO', 'SHOW_SEASON'), ('Too Hot to Handle: Germany', 'SHOW_SEASON'), ('The Later Daters', 'SHOW_SEASON'), ('Boss', 'SHOW_SEASON')]",
-  "JW probe SHOW_EPISODE: 18 items [('Good Morning STARTO', 'SHOW_SEASON'), ('Too Hot to Handle: Germany', 'SHOW_SEASON'), ('The Later Daters', 'SHOW_SEASON'), ('Dookudu', 'MOVIE')]",
+  "JW ObjectType introspection failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW probe SHOW_SEASON failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW probe SHOW_EPISODE failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "JW recent shows failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
   "TV new series ['hoc']: 1 shows; [('10-02', 337078, 'NEW SHOW')]",
-  "JW top Hoichoi movie: ['Bibaho Diaries', 'Chaalchitro: The Frame Fatale', 'The Eken: Benaras e Bibhishika', 'Kabuliwala', 'Vinci Da', 'Chaamp', 'Trailer', 'Bagha Jatin', 'Khawto', 'Labour of Love']",
-  "JW top Hoichoi series: ['Crime Of Desire', 'Charitraheen', 'Mismatch', 'Japani Toy', 'Mohomaya', 'Birangana', 'Mandaar', 'Mouchaak', 'Parnashavarir Shaap', 'Bonyo Premer Golpo']",
-  "item failed in2-hoichoi-top-series 111744 404 Client Error: Not Found for url: https://api.themoviedb.org/3/tv/111744?append_to_response=external_ids%2Ccontent_ratings%2Cimages&language=en-US&include_image_language=en%2Cnull%2Chi%2Cbn%2Cta%2Cte%2Cml%2Ckn%2Cmr%2Cpa%2Cgu%2Cur%2Cor%2Cas%2Cko%2Cja%2Czh%2Cth%2Cid%2Ces%2Cfr%2Cde%2Cit%2Cpt%2Cru%2Ctr%2Car&api_key=HIDDEN",
-  "Hoichoi Top 10: only 9/10 cards built (candidates: 10)"
+  "Hoichoi movie from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql",
+  "Hoichoi series from_jw failed: 429 Client Error: Too Many Requests for url: https://apis.justwatch.com/graphql"
  ]
 }
